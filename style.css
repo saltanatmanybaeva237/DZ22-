@@ -1,0 +1,78 @@
+.wrap {
+    max-width: 560px;
+    margin: 32px auto;
+    padding: 32px;
+    background: #fdf6fb;
+    border: 1px solid #e8c9e8;
+    border-radius: 16px;
+}
+
+h2 {
+    font-size: 22px;
+    font-weight: 500;
+    margin: 0 0 24px;
+    color: #7a4d8a;
+}
+
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    height: 130px;
+    resize: none;
+    font-size: 16px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #d9a8d9;
+    color: #4a3050;
+    background: #fff0fb;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #b97ac0; 
+}
+
+textarea::placeholder {
+    color: #c8a0c8;
+}
+
+.counters {
+    display: flex;
+    justify-content: space-between; 
+    margin-top: 24px;
+}
+
+.counter-card {
+    background: #f5eafa;
+    border: 1px solid #ddb8e8;
+    border-radius: 8px;
+    padding: 16px 24px;
+    text-align: center;
+    flex: 1; 
+}
+.counter-card:first-child {
+    margin-right: 12px;
+    background: #fceaf5; 
+    border-color: #e8b8d8;
+}
+ 
+.counter-label {
+     font-size: 13px;
+     color: #9a6aaa;
+     margin-bottom: 6px;
+    }
+  
+.count-typed {
+    font-size: 28px;
+    font-weight: 500;
+    color: #d070b0;
+}
+
+.count-left {
+    font-size: 28px;
+    font-weight: 500;
+    color: #9060c0;
+}
+.count-left.warn {
+    color: #c0406a;
+}
